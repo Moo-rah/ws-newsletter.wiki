@@ -1,6 +1,6 @@
 Welcome to the ws-newsletter wiki!
 
-This project is a JAX-WS web service using:
+This project is a JAX-WS web service using that can be deployed to Tomcat:
 
 * maven
 * jax-ws rt
